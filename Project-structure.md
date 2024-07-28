@@ -1,5 +1,5 @@
 ```
-.
+src
 ├── main
 │   ├── java
 │   │   └── com
