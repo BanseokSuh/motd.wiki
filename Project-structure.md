@@ -1,4 +1,5 @@
-src
+```
+.
 ├── main
 │   ├── java
 │   │   └── com
@@ -144,3 +145,4 @@ src
                             │   └── UserServiceTest.java
                             └── fixture
                                 └── UserEntityFixture.java
+```
