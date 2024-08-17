@@ -8,7 +8,7 @@
 
 # Join
 
-![Join](https://github.com/user-attachments/assets/52667bec-752e-41cf-af1c-34264755d220)
+![Join](https://github.com/user-attachments/assets/90d41f08-5d4c-464f-94ab-964782a2b35b)
 
 # Login
 
